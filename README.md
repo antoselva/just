@@ -1,3 +1,3 @@
 # just
 simple 
-hi=everyone 
+hi=bye
